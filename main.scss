@@ -1,0 +1,552 @@
+@import "mixins.scss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+}
+
+.container {
+  @include df;
+  background-color: black;
+  // padding: 10px 554px;
+  padding: 10px 20px;
+  h4 {
+    color: white;
+    font-family: "Satoshi";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-offset: 0%;
+    text-decoration-thickness: 0%;
+  }
+}
+
+// navbar
+.hamburger {
+  display: none;
+}
+nav {
+  @include df;
+  padding: 37px 100px;
+
+  .links {
+    @include df;
+    gap: 24px;
+    a {
+      font-family: "Satoshi";
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      leading-trim: NONE;
+      line-height: 100%;
+      letter-spacing: 0%;
+      text-decoration: none;
+      color: #000000;
+    }
+  }
+
+  input {
+    width: 577px;
+    height: 48px;
+    angle: 0 deg;
+    opacity: 1;
+    gap: 12px;
+    border-radius: 62px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    background-color: #f0f0f0;
+    border: none;
+    font-family: "Satoshi";
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-decoration: none;
+    color: #00000066;
+  }
+
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+  @media (max-width: 768px) {
+    .links {
+      display: none;
+    }
+    input {
+      display: none;
+    }
+    .hamburger {
+      display: block;
+    }
+  }
+}
+// navbar
+
+// header
+header {
+  @include df;
+  padding: 0px 100px;
+  width: 100%;
+  height: 683px;
+  background-color: #f2f0f1;
+
+  h1 {
+    font-family: "Integral CF";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    leading-trim: CAP_HEIGHT;
+    line-height: 64px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #000000;
+  }
+
+  p {
+    font-family: "Satoshi";
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: CAP_HEIGHT;
+    line-height: 22px;
+    letter-spacing: 0%;
+    margin-top: 32px;
+  }
+  button {
+    @include button;
+    margin-top: 32px;
+  }
+
+  .text {
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    margin-top: 48px;
+
+    h4 {
+      font-family: "Satoshi";
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 40px;
+      leading-trim: NONE;
+      line-height: 100%;
+      letter-spacing: 0%;
+      vertical-align: middle;
+      color: #000000;
+    }
+
+    p {
+      font-family: "Satoshi";
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      leading-trim: NONE;
+      line-height: 22px;
+      letter-spacing: 0%;
+      color: #00000099;
+    }
+  }
+  @media (max-width: 768px) {
+    h1 {
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 36px;
+      line-height: 34px;
+      letter-spacing: 0%;
+      vertical-align: middle;
+    }
+    p {
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 20px;
+      letter-spacing: 0%;
+    }
+    header img {
+      width: 390px;
+      height: 448px;
+    }
+  }
+}
+// header
+
+// images
+#images {
+  width: 100%;
+  height: 122px;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 100px;
+}
+// images
+
+// new
+#new {
+  h1 {
+    font-family: Integral CF;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #000000;
+    margin-top: 72px;
+  }
+}
+
+#cards {
+  @include df;
+  padding: 0px 100px;
+  margin-top: 55px;
+  .card-1 h3 {
+    font-family: "Satoshi";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: lowercase;
+    color: #000000;
+    margin-top: 16px;
+  }
+
+  img {
+    margin-top: 10px;
+  }
+
+  .card-2 h3 {
+    font-family: "Satoshi";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: lowercase;
+    color: #000000;
+    margin-top: 16px;
+  }
+
+  img {
+    margin-top: 10px;
+  }
+
+  .card-2 span {
+    font-family: "Satoshi";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-decoration: line-through;
+
+    color: #00000066;
+  }
+}
+// new
+.btn-2 {
+  text-align: center;
+  margin-top: 50px;
+  button {
+    @include button-2;
+  }
+}
+
+// banner
+#banner {
+  width: 1239px;
+  height: 866px;
+  border-radius: 40px;
+  background-color: #f0f0f0;
+  margin-left: 100px;
+  margin-top: 80px;
+
+  h1 {
+    font-family: "Integral CF";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    padding-top: 70px;
+  }
+
+  .img-1 {
+    margin-left: -280px;
+  }
+
+  .baner-card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 0px 100px;
+    margin-top: 50px;
+  }
+}
+
+.our {
+  padding: 0px 100px;
+  h1 {
+    font-family: "Integral CF";
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 48px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #000000;
+    margin-top: 80px;
+  }
+}
+// banner
+
+// our
+#our {
+  @include df;
+  padding: 0px 100px;
+  margin-top: 50px;
+  .our-card1 {
+    width: 400px;
+    height: 240px;
+    angle: 0 deg;
+    opacity: 1;
+    border-radius: 20px;
+    padding-top: 28px;
+    padding-right: 32px;
+    padding-bottom: 28px;
+    padding-left: 32px;
+    border-width: 1px;
+    border: 1px solid #0000001a;
+
+    h3 {
+      font-family: "Satoshi";
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 20px;
+      leading-trim: CAP_HEIGHT;
+      line-height: 22px;
+      letter-spacing: 0%;
+      color: #000000;
+    }
+
+    p {
+      font-family: "Satoshi";
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      leading-trim: NONE;
+      line-height: 22px;
+      letter-spacing: 0%;
+      color: #00000099;
+      margin-top: 12px;
+    }
+  }
+}
+// our
+
+// stay
+#stay {
+  width: 1240px;
+  height: 180px;
+  background-color: #000000;
+  border-radius: 20px;
+  @include df;
+  padding: 0px 64px;
+  margin-left: 101px;
+  margin-top: 80px;
+
+  .stay-text {
+    h1 {
+      font-family: "Integral CF";
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 40px;
+      leading-trim: NONE;
+      line-height: 45px;
+      letter-spacing: 0%;
+      color: white;
+    }
+  }
+
+  .say input {
+    width: 349px;
+    height: 48px;
+    angle: 0 deg;
+    opacity: 1;
+    gap: 12px;
+    border-radius: 62px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    background-color: white;
+    font-family: "Satoshi";
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #00000066;
+    border: none;
+  }
+
+  .say button {
+    width: 349px;
+    height: 46px;
+    angle: 0 deg;
+    opacity: 1;
+    gap: 12px;
+    border-radius: 62px;
+    padding-top: 12px;
+    padding-right: 16px;
+    padding-bottom: 12px;
+    padding-left: 16px;
+    background-color: white;
+    font-family: "Satoshi";
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+    border: none;
+    margin-top: 10px;
+  }
+}
+// stay
+
+// footer
+footer {
+  width: 100%;
+  height: 499px;
+  angle: 0 deg;
+  opacity: 1;
+  background-color: #f0f0f0;
+  // margin-top: 100px;
+  // padding: 0px 100px;
+  margin-top: 100px;
+  padding-top: 50px;
+
+  .container-2 {
+    margin-top: 100px;
+
+    @include df;
+    padding: 0px 100px;
+  }
+
+  .fr-1 {
+    h1 {
+      font-family: "Integral CF";
+      font-weight: 700;
+      font-style: Bold;
+      font-size: 33.45px;
+      leading-trim: CAP_HEIGHT;
+      line-height: 100%;
+      letter-spacing: 0%;
+      vertical-align: middle;
+      color: #000000;
+    }
+    p {
+      font-family: "Satoshi";
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 14px;
+      leading-trim: NONE;
+      line-height: 22px;
+      letter-spacing: 0px;
+      color: #00000099;
+      margin-top: 25px;
+    }
+  }
+
+  .fr-img {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 35px;
+  }
+
+  .fr-2 {
+    h3 {
+      font-family: "Satoshi";
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 16px;
+      leading-trim: NONE;
+      line-height: 18px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #000000;
+    }
+
+    a {
+      text-decoration: none;
+      display: flex;
+      padding: 10px 0px;
+      font-family: "Satoshi";
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      leading-trim: NONE;
+      line-height: 19px;
+      letter-spacing: 0px;
+      color: #00000099;
+    }
+  }
+}
+
+.textt p {
+  font-family: "Satoshi";
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: right;
+  color: #00000099;
+}
+
+.textt {
+  @include df;
+  padding: 0px 100px;
+  margin-top: 25px;
+}
+
+hr {
+  width: 1240px;
+  margin: 0px 100px;
+  margin-top: 50px;
+}
+// footer
